@@ -1,6 +1,6 @@
 {
   "_comment": "楽天証券 資産状況(2026/12時点)を反映。米国株はcur:USD(priceはドル)。投信はper:10000(1万口あたり基準価額)。同一銘柄の複数口座は合算済み。monthAbs=1単位あたり前月比だが、CSVに前月比が無いため既存値を維持している。",
-  "usdRateFallback": 159.95,
+  "usdRateFallback": 162.75,
   "holdings": [
     {
       "cat": "us",
@@ -10,7 +10,7 @@
       "unit": "株",
       "shares": 20,
       "avg": 117.115,
-      "price": 159.7799,
+      "price": 141.83,
       "monthAbs": -10.6
     },
     {
@@ -21,7 +21,7 @@
       "unit": "株",
       "shares": 5,
       "avg": 362.75,
-      "price": 711.835,
+      "price": 760.19,
       "monthAbs": 20.3
     },
     {
@@ -32,7 +32,7 @@
       "unit": "株",
       "shares": 30,
       "avg": 35,
-      "price": 27.54,
+      "price": 31.02,
       "monthAbs": -3.29
     },
     {
@@ -43,7 +43,7 @@
       "unit": "株",
       "shares": 4,
       "avg": 165.92,
-      "price": 127.15,
+      "price": 94.15,
       "monthAbs": 0.12
     },
     {
@@ -55,7 +55,7 @@
       "per": 10000,
       "shares": 1670403,
       "avg": 31232.5865,
-      "price": 43234,
+      "price": 44417,
       "monthAbs": -19
     },
     {
@@ -65,9 +65,9 @@
       "cur": "JPY",
       "unit": "口",
       "per": 10000,
-      "shares": 1073077,
-      "avg": 28738.8502,
-      "price": 36512,
+      "shares": 1073104,
+      "avg": 28739.0616,
+      "price": 37224,
       "monthAbs": -200
     },
     {
@@ -79,7 +79,7 @@
       "per": 10000,
       "shares": 158445,
       "avg": 18934.01,
-      "price": 17362,
+      "price": 18232,
       "monthAbs": -263
     },
     {
@@ -91,7 +91,7 @@
       "per": 10000,
       "shares": 5848,
       "avg": 51299.59,
-      "price": 89882,
+      "price": 97791,
       "monthAbs": -3768
     },
     {
@@ -102,7 +102,7 @@
       "unit": "株",
       "shares": 100,
       "avg": 1360,
-      "price": 1165.5,
+      "price": 1161,
       "monthAbs": 0
     },
     {
@@ -114,7 +114,7 @@
       "per": 10000,
       "shares": 30437,
       "avg": 32854.75,
-      "price": 31378,
+      "price": 31422,
       "monthAbs": 0
     },
     {
@@ -125,7 +125,7 @@
       "unit": "株",
       "shares": 10,
       "avg": 83,
-      "price": 107.4,
+      "price": 157.05,
       "monthAbs": 0
     }
   ]
